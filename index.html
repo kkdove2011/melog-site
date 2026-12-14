@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>MeLog — Personal Wellness, Diet & Lab Trends</title>
+  <style>
+    :root {
+      --bg: #f5f5f7;
+      --card: rgba(255, 255, 255, 0.82);
+      --border: rgba(0, 0, 0, 0.06);
+      --text: #1d1d1f;
+      --muted: #6e6e73;
+      --accent: #ff5442;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #0f1013;
+        --card: rgba(28, 28, 32, 0.82);
+        --border: rgba(255, 255, 255, 0.1);
+        --text: #f5f5f7;
+        --muted: #a1a1a6;
+        --accent: #ff5e4d;
+      }
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "SF Pro Display", "PingFang SC", "Helvetica Neue", sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+      -webkit-font-smoothing: antialiased;
+    }
+    .wrap { max-width: 760px; margin: 0 auto; padding: 56px 24px 80px; }
+    .hero { text-align: center; margin-bottom: 44px; }
+    .icon {
+      width: 88px; height: 88px; border-radius: 22px; overflow: hidden;
+      margin: 0 auto 20px; box-shadow: 0 12px 30px rgba(0,0,0,0.12);
+      background: #fff;
+    }
+    h1 { font-size: 36px; margin: 0 0 10px; letter-spacing: -0.02em; }
+    .subtitle { font-size: 18px; color: var(--muted); margin: 0; }
+    .grid {
+      display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 16px; margin-bottom: 36px;
+    }
+    .card {
+      background: var(--card); border: 1px solid var(--border);
+      border-radius: 22px; padding: 22px;
+      backdrop-filter: blur(18px); -webkit-backdrop-filter: blur(18px);
+    }
+    .card h3 { margin: 0 0 8px; font-size: 17px; }
+    .card p { margin: 0; font-size: 14px; color: var(--muted); }
+    .nav-links { display: flex; justify-content: center; gap: 14px; flex-wrap: wrap; margin-top: 28px; }
+    .btn {
+      display: inline-block; padding: 11px 20px; border-radius: 999px;
+      text-decoration: none; font-weight: 600; font-size: 15px;
+      background: var(--card); color: var(--text); border: 1px solid var(--border);
+    }
+    .btn.primary { background: var(--accent); color: #fff; border-color: transparent; }
+    footer { text-align: center; margin-top: 52px; font-size: 13px; color: var(--muted); }
+    footer a { color: var(--muted); text-decoration: none; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <div class="hero">
+      <div class="icon">
+        <svg viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
+          <rect width="100" height="100" fill="#ffffff"/>
+          <g transform="translate(72,76) rotate(-28) scale(1.04)">
+            <path d="M0,42 C-24,27 -46,7 -46,-15 C-46,-40 -18,-46 0,-22 C18,-46 46,-40 46,-15 C46,7 24,27 0,42 Z" fill="#ff5442"/>
+          </g>
+        </svg>
+      </div>
+      <h1>MeLog</h1>
+      <p class="subtitle">私人饮食、体检报告与健康趋势记录 · Private Wellness &amp; Lab Trends for iPhone &amp; iPad</p>
+      <div class="nav-links">
+        <a class="btn primary" href="./privacy.html">隐私政策 / Privacy Policy</a>
+        <a class="btn" href="./support.html">技术支持 / Support</a>
+      </div>
+    </div>
+
+    <div class="grid">
+      <div class="card">
+        <h3>饮食拍照与月历</h3>
+        <p>拍照自动抠图并估算营养热量，缩略图月历清晰回看每日饮食。</p>
+      </div>
+      <div class="card">
+        <h3>体检报告数字化</h3>
+        <p>本机 OCR 提取化验与影像指标，生成长期参考范围趋势图。</p>
+      </div>
+      <div class="card">
+        <h3>Apple 健康同步</h3>
+        <p>整合步数、锻炼、体重、睡眠与 HRV，直观对比长期变化。</p>
+      </div>
+      <div class="card">
+        <h3>隐私优先 · 个人数据</h3>
+        <p>数据仅存本机与你的个人 iCloud，支持离线使用与自备 AI API Key。</p>
+      </div>
+    </div>
+
+    <footer>
+      <p>&copy; 2026 MeLog &middot; <a href="./privacy.html">Privacy Policy</a> &middot; <a href="./support.html">Support</a> &middot; <a href="mailto:kkdove2021@gmail.com">kkdove2021@gmail.com</a></p>
+    </footer>
+  </div>
+</body>
+</html>

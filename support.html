@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>MeLog — 技术支持 / Support</title>
+  <style>
+    :root {
+      --bg: #f5f5f7;
+      --card: #ffffff;
+      --border: rgba(0, 0, 0, 0.07);
+      --text: #1d1d1f;
+      --muted: #6e6e73;
+      --accent: #ff5442;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #0f1013;
+        --card: #1c1c20;
+        --border: rgba(255, 255, 255, 0.1);
+        --text: #f5f5f7;
+        --muted: #a1a1a6;
+        --accent: #ff5e4d;
+      }
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "PingFang SC", "Helvetica Neue", sans-serif;
+      background: var(--bg); color: var(--text); line-height: 1.7;
+    }
+    .wrap { max-width: 760px; margin: 0 auto; padding: 40px 20px 72px; }
+    .top { display: flex; justify-content: space-between; align-items: center; margin-bottom: 24px; }
+    .top a { color: var(--accent); text-decoration: none; font-weight: 600; font-size: 15px; }
+    .card {
+      background: var(--card); border: 1px solid var(--border);
+      border-radius: 22px; padding: 28px; margin-bottom: 20px;
+    }
+    h1 { margin: 0 0 8px; font-size: 28px; }
+    h2 { margin: 22px 0 8px; font-size: 17px; }
+    p { font-size: 15px; margin: 0 0 12px; }
+    .muted { color: var(--muted); }
+    a { color: var(--accent); }
+    .cta {
+      display: inline-block; margin-top: 8px; padding: 11px 20px; border-radius: 999px;
+      background: var(--accent); color: #fff !important; text-decoration: none; font-weight: 600; font-size: 15px;
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <div class="top">
+      <a href="./index.html">&larr; MeLog</a>
+      <a href="./privacy.html">隐私政策 / Privacy Policy</a>
+    </div>
+
+    <div class="card">
+      <h1>MeLog 技术支持 / Support</h1>
+      <p class="muted">遇到使用问题、功能建议或内购恢复需求？欢迎随时邮件联系我们，通常会在 24–48 小时内回复。</p>
+      <a class="cta" href="mailto:kkdove2021@gmail.com?subject=MeLog%20Support">发送支持邮件：kkdove2021@gmail.com</a>
+
+      <h2>常见问题 / FAQ</h2>
+
+      <h2>1. 不配置 AI API Key 也能正常使用吗？</h2>
+      <p>可以。饮食拍照抠图与记录、体重与 Apple 健康同步、趋势图表、体检报告 OCR/手动记录以及本机离线基础健康分析均无需任何 API Key。配置自己的 API Key 仅用于解锁深度 AI 识图与综合解读。</p>
+
+      <h2>2. 如何恢复已购买的 MeLog Pro？</h2>
+      <p>打开 MeLog → 右上角「设置」→ 点击顶部的「解锁 MeLog Pro」→ 点击底部「恢复购买」，登录购买时的 Apple ID 即可在所有设备上永久恢复。</p>
+
+      <h2>3. Apple 健康数据未同步怎么办？</h2>
+      <p>请前往 iPhone「设置 → 健康 → 数据访问与设备 → MeLog」，确认所需读取权限已全部开启，再回到 MeLog 设置中点击「立即同步」。</p>
+
+      <h2>4. Can I use MeLog without an AI API Key?</h2>
+      <p>Yes! Meal logging with on-device food cutouts, weight &amp; Apple Health sync, trend charts, lab OCR/manual entry, and baseline on-device health summaries all work completely offline with no API key required.</p>
+
+      <h2>5. How do I restore MeLog Pro on a new device?</h2>
+      <p>Open MeLog &rarr; Settings &rarr; MeLog Pro &rarr; tap <strong>Restore Purchases</strong> while signed in with the same Apple ID.</p>
+    </div>
+  </div>
+</body>
+</html>

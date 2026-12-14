@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>MeLog — 隐私政策 / Privacy Policy</title>
+  <style>
+    :root {
+      --bg: #f5f5f7;
+      --card: #ffffff;
+      --border: rgba(0, 0, 0, 0.07);
+      --text: #1d1d1f;
+      --muted: #6e6e73;
+      --accent: #ff5442;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #0f1013;
+        --card: #1c1c20;
+        --border: rgba(255, 255, 255, 0.1);
+        --text: #f5f5f7;
+        --muted: #a1a1a6;
+        --accent: #ff5e4d;
+      }
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "PingFang SC", "Helvetica Neue", sans-serif;
+      background: var(--bg); color: var(--text); line-height: 1.7;
+    }
+    .wrap { max-width: 760px; margin: 0 auto; padding: 40px 20px 72px; }
+    .top { display: flex; justify-content: space-between; align-items: center; margin-bottom: 24px; }
+    .top a { color: var(--accent); text-decoration: none; font-weight: 600; font-size: 15px; }
+    .card {
+      background: var(--card); border: 1px solid var(--border);
+      border-radius: 22px; padding: 28px; margin-bottom: 20px;
+    }
+    h1 { margin: 0 0 6px; font-size: 28px; }
+    h2 { margin: 22px 0 10px; font-size: 18px; }
+    .meta { color: var(--muted); font-size: 14px; margin-bottom: 18px; }
+    p, li { font-size: 15px; color: var(--text); }
+    ul { padding-left: 20px; }
+    li { margin-bottom: 8px; }
+    .muted { color: var(--muted); }
+    a { color: var(--accent); }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <div class="top">
+      <a href="./index.html">&larr; MeLog</a>
+      <a href="./support.html">技术支持 / Support</a>
+    </div>
+
+    <div class="card">
+      <h1>MeLog 隐私政策与医疗免责声明</h1>
+      <div class="meta">更新日期：2026年12月</div>
+
+      <h2>1. 数据仅属于你（零开发者服务器收集）</h2>
+      <ul>
+        <li><strong>本机与个人 iCloud 存储</strong>：你在 MeLog 中记录的饮食、餐食照片、体重、体检报告、指标趋势与个人健康记忆，均直接保存在你的 iOS / iPadOS 设备本地，并在开启 iCloud 后仅同步至你的个人 Apple iCloud 私有数据库。开发者不搭建云端健康数据库，无法访问、查看或出售你的任何数据。</li>
+        <li><strong>Apple 健康（HealthKit）数据</strong>：MeLog 仅在你明确授权后读取 Apple 健康中的步数、锻炼时长、活动热量、静息心率、HRV、睡眠与体重，用于在 App 内绘制趋势图表及生成本机健康摘要。我们绝不将 HealthKit 数据用于广告、营销、用户画像或向任何第三方数据经纪商共享。</li>
+        <li><strong>相机与相册权限</strong>：仅用于你主动拍摄/选择餐食照片（本机 Vision 抠图）、导入体检报告（本机 OCR）或设置个人背景壁纸。</li>
+        <li><strong>离线可用与可选第三方 AI（BYOK）</strong>：无需填写任何 API Key 即可离线使用核心记录、图表与本机基础健康分析。如果你主动配置自己的第三方 AI API Key（如 Gemini、OpenAI、Claude、DeepSeek 等），密钥仅加密存储于你的系统 iOS Keychain（钥匙串）中；仅当你主动点击 AI 分析按钮时，相关请求才会从你的设备直接发往你所选的 AI 服务商（默认开启姓名/手机号脱敏）。</li>
+        <li><strong>无广告、无跨应用追踪</strong>：MeLog 不包含第三方广告 SDK，不进行任何形式的跨应用或跨网站追踪。</li>
+      </ul>
+
+      <h2>2. 医疗免责声明</h2>
+      <p>MeLog 仅作为日常健康记录、饮食追踪与生活方式整理工具，<strong>并非医疗器械，不提供医疗诊断、处方或临床治疗建议</strong>。如遇体检指标异常、备孕/孕期护理、慢病管理或身体不适，请务必咨询专业执业医生。</p>
+
+      <h2>3. 联系我们</h2>
+      <p>如对隐私保护或数据处理有任何疑问，请发送邮件至：<a href="mailto:kkdove2021@gmail.com">kkdove2021@gmail.com</a></p>
+    </div>
+
+    <div class="card">
+      <h1>MeLog Privacy Policy &amp; Medical Disclaimer</h1>
+      <div class="meta">Last Updated: December 2026</div>
+
+      <h2>1. Your Data Stays Yours</h2>
+      <ul>
+        <li><strong>Local &amp; Personal iCloud Storage</strong>: Your meals, food photos, weight logs, lab reports, biomarker trends, and personal health memory are stored locally on your device via Apple SwiftData and, when enabled, synced exclusively through your personal Apple iCloud Private Database. The developer has zero access to your health data.</li>
+        <li><strong>Apple Health (HealthKit)</strong>: With your explicit permission, MeLog reads steps, workout minutes, active energy, resting heart rate, HRV, sleep, and body mass solely to visualize trends and generate on-device summaries. HealthKit data is never used for advertising, marketing, or shared with third parties.</li>
+        <li><strong>Camera &amp; Photos</strong>: Used only when you choose to photograph meals, import lab reports for on-device OCR, or pick a custom wallpaper.</li>
+        <li><strong>Offline-First &amp; Optional BYOK AI</strong>: All core tracking, charts, food cutouts, OCR, and baseline summaries work offline without an API key. If you choose to configure your own third-party AI API key, it is stored encrypted in iOS Keychain, and requests go directly from your device to your selected provider only when you explicitly invoke an AI feature.</li>
+        <li><strong>No Ads &amp; No Tracking</strong>: MeLog contains no ad SDKs and does not track you across apps or websites.</li>
+      </ul>
+
+      <h2>2. Medical Disclaimer</h2>
+      <p>MeLog is intended for general wellness tracking and personal organization only. It is <strong>not</strong> a medical device and does not provide medical diagnoses, prescriptions, or clinical advice. Always consult a qualified physician for medical decisions, abnormal lab results, or prenatal care.</p>
+
+      <h2>3. Contact</h2>
+      <p>Questions about privacy? Contact us at <a href="mailto:kkdove2021@gmail.com">kkdove2021@gmail.com</a>.</p>
+    </div>
+  </div>
+</body>
+</html>
